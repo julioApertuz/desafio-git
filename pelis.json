@@ -1,0 +1,27 @@
+[
+  {
+    "title": "The Matrix",
+    "rating": 5,
+    "tags": ["sci-fi", "acción", "clásica"]
+  },
+  {
+    "title": "Harry Potter and the Magic Stone",
+    "rating": 4,
+    "tags": ["fantasía", "magia", "familiar"]
+  },
+  {
+    "title": "Inception",
+    "rating": 4,
+    "tags": ["sci-fi", "thriller", "nueva"]
+  },
+  {
+    "title": "Practical Magic",
+    "rating": 3,
+    "tags": ["romance", "magia"]
+  },
+  {
+    "title": "Die Hard",
+    "rating": 5,
+    "tags": ["acción", "thriller", "clásica"]
+  }
+]
